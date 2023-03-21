@@ -1,7 +1,7 @@
 Ik heb een lessen van Justus gevolgd, hoe node en ejs werken, hoe  je gegevens uit Ap haalt, hoe  je het filtert of gegevens definieert en valse gegevens maakt met behulp van krijn op donderdag en deze toevoegt aan de members. Ik had het echt nodig voor mijn idee.
 
 
-```ejs
+```js
 
 app.get('/', (request, response) => {
 
@@ -12,7 +12,7 @@ app.get('/', (request, response) => {
 ```
 
 
-```ejs
+```js
  fetchJson(squadUrl).then((data) => {
     data.squad.members = data.squad.members.map(function(member) {
       if (!member.residence) {
