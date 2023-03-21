@@ -11,7 +11,7 @@ app.get('/', (request, response) => {
 
 ```
 
-hier onder kan je zien hoe heb ik nep data toegevoegd aan de Api
+Hieronder zie je  hoe  ik nep data  aan de API heb toegevoegd
 ```js
  fetchJson(squadUrl).then((data) => {
     data.squad.members = data.squad.members.map(function(member) {
