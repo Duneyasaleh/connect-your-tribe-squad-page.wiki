@@ -1,1 +1,3 @@
-d
+In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voeren en formuleer je een aantal uitgangspunten waar je ontwerp aan moet voldoen.
+
+voor deze opdracht werken wij in node.js, de opdracht was maak je visitekaartje van de eerste periode in de node. mijn eerste stap was het onderzoek maken over node.js want ik heb 1x meer gewerkt maar wat het wel kleine opdracht, dus voor deze opdracht had ik wel wat er over gelezen. en dan update mijn npm en [connect-your-tribe-profile-card](https://github.com/Duneyasaleh/connect-your-tribe-profile-card) geforkt.
